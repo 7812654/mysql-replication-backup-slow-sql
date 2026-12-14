@@ -1,0 +1,1 @@
+mysql> SHOW REPLICA STATUS\G             Replica_IO_State: Waiting for source to send event                  Source_Host: 192.168.136.130                  Source_User: repl           Replica_IO_Running: Yes          Replica_SQL_Running: Yes                Last_IO_Errno: 0                Last_IO_Error:
