@@ -1,1 +1,12 @@
-[mysqld]server-id = 1log-bin = mysql-binbinlog_format = ROWgtid_mode = ONenforce_gtid_consistency = ONbinlog_row_image = FULLinnodb_buffer_pool_size = 4Ginnodb_buffer_pool_instances = 4innodb_log_file_size = 512Mmax_connections = 150
+[mysqld]
+server-id = 1
+log-bin = mysql-bin
+binlog_format = ROW
+gtid_mode = ON
+enforce_gtid_consistency = ON
+binlog_row_image = FULL
+
+innodb_buffer_pool_size = 4G
+innodb_buffer_pool_instances = 4
+innodb_log_file_size = 512M
+max_connections = 150

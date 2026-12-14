@@ -1,1 +1,12 @@
-[mysqld]server-id = 2relay-log = mysql-relay-binlog-bin = mysql-slave-bingtid_mode = ONenforce_gtid_consistency = ONread_only = ONinnodb_buffer_pool_size = 4Ginnodb_buffer_pool_instances = 4innodb_log_file_size = 512Mmax_connections = 150
+[mysqld]
+server-id = 2
+relay-log = mysql-relay-bin
+log-bin = mysql-slave-bin
+gtid_mode = ON
+enforce_gtid_consistency = ON
+read_only = ON
+
+innodb_buffer_pool_size = 4G
+innodb_buffer_pool_instances = 4
+innodb_log_file_size = 512M
+max_connections = 150
